@@ -33,7 +33,7 @@ indian-traffic-vehicle-counter/
 ### Option A: Local Setup
 1. Clone this repository and move into the folder:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/indian-traffic-vehicle-counter.git](https://github.com/YOUR_USERNAME/indian-traffic-vehicle-counter.git)
+   git clone [https://github.com/SajithhM/indian-traffic-vehicle-counter.git](https://github.com/SajithhM/indian-traffic-vehicle-counter.git)
    cd indian-traffic-vehicle-counter
    ```
 2. Install dependencies:
