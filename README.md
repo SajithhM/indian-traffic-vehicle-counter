@@ -2,7 +2,8 @@
 
 A computer vision pipeline built with **YOLOv8** and **OpenCV** that detects, tracks, and counts vehicles in Indian road dashcam footage while exporting an annotated output video with a live count overlay.
 
-![Detection Output Demo](demo.png)
+<img width="1919" height="930" alt="demo" src="https://github.com/user-attachments/assets/8c8f6a92-1cdb-4695-88d3-b2d8c9be53f2" />
+
 
 ## Features
 - **Multi-class vehicle detection:** Filters YOLOv8 COCO predictions to `car`, `motorcycle`, `bus`, and `truck` (`classes=[2, 3, 5, 7]`).
