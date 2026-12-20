@@ -66,4 +66,4 @@ indian-traffic-vehicle-counter/
 - Log timestamped vehicle counts to SQLite for traffic analytics.
 
 ## Author
-**Sajith M** — B.Tech CSE (AI-ML), SRM Easwari Engineering College, Chennai
+**Sajith M** — B.E CSE (AI-ML), SRM Easwari Engineering College, Chennai
