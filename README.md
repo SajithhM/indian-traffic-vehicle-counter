@@ -58,7 +58,7 @@ indian-traffic-vehicle-counter/
 
 ## Observed Limitations
 - **Occlusion in dense lanes:** Large vehicles (such as trucks) can visually overlap smaller adjacent cars, causing the smaller vehicle to be missed or swallowed by the larger bounding box.
-- **India-specific classes:** The pre-trained COCO model (`yolov8n.pt`) does not include native classes for common Indian vehicles like auto-rickshaws or tempos.
+- **India-specific classes:** The pre-trained COCO model (`yolov8n.pt`) does not include native classes for common Indian vehicles like auto-rickshaws or tempo.
 
 ## Planned Improvements
 - Fine-tune YOLOv8 on custom-annotated Indian traffic datasets (prepared with Label Studio) to cover auto-rickshaws, riders, and dense occlusion cases.
