@@ -15,7 +15,7 @@ A computer vision pipeline built with **YOLOv8** and **OpenCV** that detects, tr
 ## Why ID-Based Counting?
 A fixed horizontal line-crossing trigger works well for overhead CCTV footage, but on a moving dashcam, vehicles ahead travel at similar speeds and oncoming traffic exits off the sides of the frame before reaching a bottom counting line. Tracking unique IDs with a short frame-persistence threshold handles dashcam perspective reliably.
 
-## Tech Stack
+## Tech Stacks
 - **Python**
 - **YOLOv8 (Ultralytics)**
 - **OpenCV (`opencv-python`)**
