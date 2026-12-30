@@ -5,6 +5,7 @@ A computer vision pipeline built with **YOLOv8** and **OpenCV** that detects, tr
 <img width="1919" height="930" alt="demo" src="https://github.com/user-attachments/assets/8c8f6a92-1cdb-4695-88d3-b2d8c9be53f2" />
 
 
+
 ## Features
 - **Multi-class vehicle detection:** Filters YOLOv8 COCO predictions to `car`, `motorcycle`, `bus`, and `truck` (`classes=[2, 3, 5, 7]`).
 - **Persistent ID tracking:** Uses `model.track(..., persist=True)` to follow vehicles across frames and prevent double-counting
